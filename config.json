@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "generator_seed": 41752,
+  "seeds": [17, 41, 83],
+  "arms": ["fixed", "retry", "full", "no_memory", "no_gain"],
+  "rounds": 5,
+  "train": 72,
+  "block": 12,
+  "held": 60,
+  "draws": 3,
+  "max_weight": 3.0,
+  "min_gain": 0.01,
+  "bootstrap": 2000
+}

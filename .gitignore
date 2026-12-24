@@ -1,0 +1,20 @@
+# Track only the files needed to reproduce the experiment.
+/*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/RESULTS.md
+!/audit.py
+!/common.py
+!/config.json
+!/executor.py
+!/generate.py
+!/guard.py
+!/judge.py
+!/learner.py
+!/network.py
+!/protocol.md
+!/run.py
+!/search.py
+!/summarize.py
+!/tests.py
