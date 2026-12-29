@@ -1,0 +1,15 @@
+{
+  "title": "synthetic demonstration dataset case schema",
+  "description": "Format-only schema. These fields are not the paper's main experiment data.",
+  "type": "object",
+  "required": ["case_id", "label", "po", "sku", "documents", "gold_status"],
+  "properties": {
+    "case_id": {"type": "string"},
+    "label": {"type": "string", "description": "synthetic demonstration dataset label"},
+    "po": {"type": "string"},
+    "sku": {"type": "string"},
+    "documents": {"type": "array"},
+    "gold_status": {"enum": ["conclude", "manual_review", "blocked"]},
+    "notes": {"type": "string"}
+  }
+}

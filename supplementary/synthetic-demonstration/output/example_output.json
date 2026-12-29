@@ -1,0 +1,22 @@
+{
+  "dataset_label": "synthetic demonstration dataset",
+  "main_experiment": false,
+  "records": 10,
+  "labels": {
+    "complete_evidence": 2,
+    "qa_missing": 1,
+    "carton_mark_missing": 1,
+    "artwork_version_conflict": 1,
+    "quantity_conflict": 1,
+    "sku_mismatch": 1,
+    "unreadable_evidence": 1,
+    "retrieval_noise": 1,
+    "parent_child_order": 1
+  },
+  "status_counts": {
+    "conclude": 4,
+    "blocked": 4,
+    "manual_review": 2
+  },
+  "warning": "Format demonstration only. Do not use as paper results."
+}

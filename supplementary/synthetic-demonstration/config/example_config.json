@@ -1,0 +1,8 @@
+{
+  "dataset_label": "synthetic demonstration dataset",
+  "main_experiment": false,
+  "network": false,
+  "read_only": true,
+  "status_policy": "format demonstration only",
+  "fields": ["quantity", "unit_price", "artwork_version", "qa_status", "carton_mark_version"]
+}

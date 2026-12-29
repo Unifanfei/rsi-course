@@ -1,0 +1,12 @@
+[
+  {"case_id":"demo-01","label":"complete_evidence","po":"PO-DEMO-001","sku":"SKU-DEMO-001","documents":["po","pif","qa","carton"],"gold_status":"conclude","notes":"synthetic demonstration dataset"},
+  {"case_id":"demo-02","label":"complete_evidence","po":"PO-DEMO-002","sku":"SKU-DEMO-002","documents":["po","pif","qa","carton"],"gold_status":"conclude","notes":"synthetic demonstration dataset"},
+  {"case_id":"demo-03","label":"qa_missing","po":"PO-DEMO-003","sku":"SKU-DEMO-003","documents":["po","pif","carton"],"gold_status":"blocked","notes":"synthetic demonstration dataset"},
+  {"case_id":"demo-04","label":"carton_mark_missing","po":"PO-DEMO-004","sku":"SKU-DEMO-004","documents":["po","pif","qa"],"gold_status":"blocked","notes":"synthetic demonstration dataset"},
+  {"case_id":"demo-05","label":"artwork_version_conflict","po":"PO-DEMO-005","sku":"SKU-DEMO-005","documents":["po","pif-old","pif-new","qa","carton"],"gold_status":"manual_review","notes":"synthetic demonstration dataset"},
+  {"case_id":"demo-06","label":"quantity_conflict","po":"PO-DEMO-006","sku":"SKU-DEMO-006","documents":["po-100","pi-200","pif","qa","carton"],"gold_status":"manual_review","notes":"synthetic demonstration dataset"},
+  {"case_id":"demo-07","label":"sku_mismatch","po":"PO-DEMO-007","sku":"SKU-DEMO-007","documents":["po-wrong-sku","pif-wrong-sku"],"gold_status":"blocked","notes":"synthetic demonstration dataset"},
+  {"case_id":"demo-08","label":"unreadable_evidence","po":"PO-DEMO-008","sku":"SKU-DEMO-008","documents":["unreadable-placeholder"],"gold_status":"blocked","notes":"synthetic demonstration dataset"},
+  {"case_id":"demo-09","label":"retrieval_noise","po":"PO-DEMO-009","sku":"SKU-DEMO-009","documents":["marketing-01","marketing-02","po","pif","qa","carton"],"gold_status":"conclude","notes":"synthetic demonstration dataset"},
+  {"case_id":"demo-10","label":"parent_child_order","po":"PO-DEMO-010","sku":"SKU-DEMO-010","documents":["parent-po","child-po","pif","qa","carton"],"gold_status":"conclude","notes":"synthetic demonstration dataset"}
+]
